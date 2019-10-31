@@ -10,7 +10,7 @@ In AWS, for windows AMIs,the private key file is required to obtain the password
 ### b.What is the public key? 
 A user public key is a counterpart to user private key. They are generated at the same time. The user public key can be safely revealed to anyone, without compromising user identity.
 
-###c. Why do we need to configure SSH ?
+### c. Why do we need to configure SSH ?
 SSH, or secure shell, is the most common way of connecting to Linux hosts for remote administration. Although the basics of connecting to a single host are often rather straight forward, this can become unwieldy and a much more complicated task when you begin working with a large number of remote systems.
 OpenSSH allows you to provide customized client-side connection options. These can be saved to a configuration file that can be used to define per-host values.
 Each user on your local system can maintain a client-side SSH configuration file. These can contain any options that you would use on the command line to specify connection parameters, allowing you to store your common connection items and process them automatically on connection.
